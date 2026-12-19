@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7884988dfba5d978f7993c8bf35b6334be462f36ed1f960356ae6654c852cbd8",
+  "claims": [
+    {
+      "id": "claim_9d0c9b85107947208643edff19591a9f",
+      "statement": "init.js 会依次检查 Node 18+、Playwright、config.json（缺失时从 config.example.json 复制）以及 SaaS 和镜像 API 的连通性，但不执行登录或商品修改。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/init.js#L129-L160",
+          "version": "repo-lines-v1:sha256:08868aa25d38ff2f52ce601fc5b300ef99d4ae1270892a57ce83e2f592378456:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4YTQ0NWU5YjI5YjFlOGQ1YmNhMGY2ZmNlYWIyOWI3YzFkYmUxMzYyNWQxNDQyYmJjNTQwNDI2MTJmY2FkYjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjNWFkNDYwYTc4NTQwNzZkOGY4NmYxOWFhMGNkZDVmMjdiOTFlZmU5M2U2NjFjMzQyMTMwOWE4MjEyMzZhOWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmMzg4N2RmNTNjNTQ3MDNiNGQyYzIxZjMxMmI2ZjYwMDc5YjEzNGM3MGFmODdmOGM1OWNiYTQyYjQxY2Q4OTAifQ"
+        },
+        {
+          "resource": "repo://scripts/init.js#L24-L124",
+          "version": "repo-lines-v1:sha256:98b3e925685cafd318ed90c1ad356a75b9770921eff0d2c0a2142417c00a8bcd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJjYTIxN2Q5NWJjNTFlZWY0NzY5YTExZDVhYjYwMWMzODA1YWFiMjNjNjVkMTBjMmY4N2Q2NjU0N2Y2YzBmOGI2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlMjJmYWE1MzViZDJlYTNkNTJlNzQxZWQ0NTQ0MzViN2ZlNDllODM1ODZlOTQzZDk4ZDgyYmJmYjI0ZDFmNWM1IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIwMjg0NDljZjVhM2M3ZmUxODAwNjZiZWE4YzA0ZmI3YmRmOWQzMjdjMTQzM2NlMWIzZDE2MTY5NTY0MTRmNmZjIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlYmRjMzE4M2VhOGJhM2M0NWYzNDEzMTA5OGY4NTU1ODVhMTUzYjRiMGZmYjg5M2FmODllZTU2YTcxNzM3MDg0In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_3b90ac4749e44b9086fa05f3bd9156b4",
+      "statement": "config-loader 读取 config.json 时解析 ${ENV_VAR}，并在 .env 存在时加载其中的键值，已存在的环境变量优先。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/lib/config-loader.js#L13-L28",
+          "version": "repo-lines-v1:sha256:92cd843a4217d4e0f2db7ed7d35d0d9b45cc53b90643468e12f424c7a77bd44d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwYzAxOGViNDg4OGY4ZTdjZjdiNTQxYzYyNWJhYjcwYWViMjQ5ODcxZjc4MjQxMjY0NmQ4MDE4Y2Q5Njk0NjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiMTE0NjQ2NjgxYmFkOGQ5NTY1OTlmZmYzYTdjZmQyZWNiMjMzZDBlYjYyZjVmMDA0M2YzZmRjMWFlNjNiZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBiOGM1YTZjZjkwZjIzMmNiZDBmZGI4MWM5NWU4NmUwMTRlNWI0ODA1NmM5M2MxYjZlMmE2OWE5NWYwOGI0NmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_74eb86befeff469f86d191513c9ab17f",
+      "statement": "config.json、.env、.browser-data、.daemon 状态文件和 tasks/ 都被 .gitignore 忽略，仓库只保留 config.example.json 作为模板。",
+      "evidence": [
+        {
+          "resource": "repo://.gitignore#L1-L17",
+          "version": "repo-lines-v1:sha256:97c2540f7d8093be215337249b65067f031f1ffda93a52907ea4385d4a6438c3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1M2JkYjllNGM0MzBiYjQ2ZjA1Mjg5ZDBkMmMzN2Q2Yjk5MTI4Zjc4YWI4MGQ0ZmE5MjljNTBhZjczM2JlOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxYzIxZWEwOGE0ZTliNGQ2OGNkN2UwMTk4NWNhZWI2MTg0MGQ5YWJiYjNjY2VmODMzNmU2MTc5MDk3NWEzZDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_703ee1e69b804343a0bc0cc9eef89fb7",
+      "statement": "当前代码实际执行的 rules 字段只有 maxPrice、minPrice、minStock 和 maxChangePercent；confirmOnMultipleMatch、immediateVerify、delayedVerifyMinutes、maxBatchSize 等示例字段没有脚本读取。",
+      "evidence": [
+        {
+          "resource": "repo://config.example.json#L48-L57",
+          "version": "repo-lines-v1:sha256:ef5fa2c156bfbee49aced8e4d3a3e05533ab11dfb56f50129d8cbbf4bc547633:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiNjUxYTg1YmQxZTY3ODYzYmMwZTUzZWUyMmUxOGEzMmVjOWJlZGM3ZWM1NjZmZDM1NDk3OWE0OTVkY2M1OWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwYzk0OTg1NTI2YzFjNTdlZjAwYzAwZDNmNGRjOTA2MTU2NzdhMGEzNmE4Yjc5NWRmZjlhZmZkNTBmZTlmNTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiNGJlMTIzMmVkMGY5NDQwZDQ4M2M0NGZjYzE0YzZmNGZkNDA1Mzk0YjQxNGVhZDA2MjM3ZGM2MjI5ODI5YmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIwZDc0MDM1NWRhOGQ5MmEyZWNkYTZkOWFmZmE3YWVkZGNiYjkwMjEyZjYyNDE2ZTQ3ZDIzYjA4YjJjZWFkMjMifQ"
+        },
+        {
+          "resource": "repo://scripts/lib/rule-checker.js#L5-L28",
+          "version": "repo-lines-v1:sha256:b58867f25c2a53d0ffe4762dd6f9fc573431e8ebfb627e4a3e39f7d18a0207ff:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxNDNiZDEzNDZkNGNiNjgxMTc2ZGYzODQ3YzcxOTY1NzdhNGRhYWY1MWY5NzI5ZDQ5NDFiZmRlNGQ5NDBhZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM0MGEzOWIwZmI4MGFhOTRiNWJmYjI0MjllZWQyY2EwMWM2ZjE0ZmRkMDBjOGFjODhiZmMwNjIyYzIyMzI2ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI2ODc3NWQ3MDM0NWI3MGM2ZDIxZGJhZjViNDk4ZDlhNjY0MjM5MmVjYWM3ZWYyNTBjNDI1MGNhMmU5ZDhiZjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0c021e5db91f43509abc68a9a7a980ef",
+      "statement": "daemon 只绑定 127.0.0.1，要求每个请求携带 X-Rental-Agent-Token，并写入 PID/端口/令牌文件；除 ping 外的命令串行执行，浏览器惰性初始化并复用 .browser-data 会话。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L1169-L1179",
+          "version": "repo-lines-v1:sha256:0ef3d9f3e4c730de42583084515f21a067d7a24efffbc4850b895a0576d04386:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhOTMzNTYzOTllZTMxMWM2NDFjNzA0ZjRmM2QzNjVkMjY3NTQ0NDQyMjEyMDNhNmEzODY1ZTRiOGRhNmQ1OWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwMDAyYjUyNGM1ZWJiMzhmYWVlNTBkNDRiYmM4YTU3NTU2NDM3YTYwZDY4MjZlMGUzM2U4Y2MxNzg4ODhiZmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY5OThhOTkyNzczYTdiMWFkYWQ3ZTlkNGE4MjIzZWEzMTZjMGY5ZTlmMmU3ODMzZWJiMTczZjJkZDA2ZDYyNmEifQ"
+        },
+        {
+          "resource": "repo://scripts/playwright-runner.js#L975-L1041",
+          "version": "repo-lines-v1:sha256:33b63b6cc11081c7fa5a539a452da0c63f411c6ea12bdf6792fa4eae3eaca6f3:eyJzZWxlY3RlZExpbmVDb3VudCI6NjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YjI5MzE2Y2VmN2JhMWUzNGIwZDNkMDFmNWZmOTI5ODZkNTlmNWJjNDc4OWJiMDYwYzdiODJiZWIxOWFlZGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4YWI2YjZmODk5NDZiODZlNDZiMDUxODYxM2UyNmQ0N2YxYTYyOTZhYjE2OGI2YjJhMjNlODc1NmQ3Zjc0ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkNjAzZjRhZDRmNGY2NmE1NGU1OTE3ZDhkZjIwOTYyNjNiMmM5OTVlNWFiOTVmMmVmZjdlNGM5YjQxZjgyMjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ad98e32f64c84bda85bcb443faf44c15",
+      "statement": "镜像 batch-spec 与平台搜索都会排除名称以 MQ 开头或含 0.01/0.1 链接价的商品，并在 excluded 中给出排除原因。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/mirror-search.js#L105-L134",
+          "version": "repo-lines-v1:sha256:c15e38dd6a3dbf4d5d7265578bb6b3fefb3f2be5f427df08b39df4cb74372c4a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3YzRhNjE2ZDNhODM0ODEwZGU3ZWFlYzkwZmIzODJhOWIyYzgzNmY5N2FjMDVmMDJhMjI3YzgzMTEzMzQxNmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhN2I5MTVkMjdmOTYwODU0NWU2YTBkOGNlOTk3MTk0YjNkMzM5OTA1OTFjYWFkMjBjZmRjMjllMzMwNTMyMDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY2YTM0ZDdjODgzMzZjYThjNzEwMWIwZDMwNWM3NmVlMjk0ZDRkMjc1YmExNGQ2OGNkMmY0OGVkNGMzZTRmOWEifQ"
+        },
+        {
+          "resource": "repo://scripts/playwright-runner.js#L816-L842",
+          "version": "repo-lines-v1:sha256:feb6025f65b36bd5241aca0cf4db558eec61a0c157219470d36591794e1e7098:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0NzJlMjI5NzM1ZjE2ODcxNWQyZWMxNGU4MDE4YjA4MTZiZDIzNjYwZjZmZGY1NmU2M2E3Yzk2MWJhNGExZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE0NzRhZWM2ZTVjOTQwNWYyZjc5OTdlMzI1OGQyY2E3NDgxZDE4YWJkYjM4OWY1MTA5NTFhN2IyZTRhOTBjZGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkNGE1NjA3YjhiZDE0ZjJkMzNjMjE4OWMwODM3NDg4ZTY4M2Q4MmI2MTAyOTVmMGE5N2VkOWU0NWIwMTU5MTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b5ba5f3456c74b599b5af26af204d38c",
+      "statement": "apply 失败时不会提交；submit 的 error/unknown 与回读不一致分别有不同语义；rollback 必须先用 --confirm 才执行；镜像回写要求 delayed_verified 且无失败项。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/batch-runner.js#L325-L360",
+          "version": "repo-lines-v1:sha256:8fd9a355c693cdb727201aab9c23675db2b50514ca4af22d98491afa794e72cc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2N2Q3YWI2N2JmZDBiYzQyYTRjOTIzYmFlZTM2MTEzNTFjOTVlYTQwODlkNWIwMDg4ZjI1YTIwYjZkMGJiYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkOWE3YzFkNDc5YzRiZjY1MjQ0MTQ3NDZlMjE1YjUwNjM2MTViZjZmYTJkZTkzYTc3YmJiMjc4OGE0ZDNkMmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIwZDc3ZDM2MmY1ODkxYjYxZTk3ODBhY2EyYjFiMmFkYzM0YzliNzkzY2I2NTUyMjJlMGZhY2MzMjZjZDdiYTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI5M2NlMDM1MTdkMjFkOGE2NzRiZjIwYTlkOGJlMzg5NDg2MjA5ZGE0YjcyMzJmODA3NTMyNTEyOGMzNjlmYTUifQ"
+        },
+        {
+          "resource": "repo://scripts/batch-runner.js#L615-L717",
+          "version": "repo-lines-v1:sha256:7f002eb67e7416f5a7f7b30ad918f7f1fc4dccdfe64b4a3736aa74d3dcbc1b6d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiMDE0NzI0M2I0NWZkYWY5ODFhNzQ0NjliYzFmN2I1NGI0YmY5ZGRiOWRiODI5NmE5YmJiM2VmNGZjMDFlZDU4IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlMjJmYWE1MzViZDJlYTNkNTJlNzQxZWQ0NTQ0MzViN2ZlNDllODM1ODZlOTQzZDk4ZDgyYmJmYjI0ZDFmNWM1IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIyZGU3NmJkOWNkMGI2N2E1Zjg2MGIzYjYyMWJhOTU2OTFmNDUwYTNhOTg5YzViYzhkMTMzZDQwODQzNWNhZWY4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlYmRjMzE4M2VhOGJhM2M0NWYzNDEzMTA5OGY4NTU1ODVhMTUzYjRiMGZmYjg5M2FmODllZTU2YTcxNzM3MDg0In0"
+        },
+        {
+          "resource": "repo://scripts/mirror-search.js#L248-L257",
+          "version": "repo-lines-v1:sha256:dd1e2c0244e9e113cb13d90f2ebe3cfb00907928eb7731662a07c00d158d9963:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkZGRkY2Q5OGI5MjQ0MzgyODU5NDE1MWNhZmMxMmRlYjFlMDY1YmEyOGNiNGM2ZTEzNmU0YTdmZDIxNWI4OWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhYTY4NzhmZDc3ODVhYzVhM2Q0ZDgzZjk4MjFjOGM1YWNjYzE2M2JjZTYyNDlmMTg2MDUzOTQwODVkNzAzOWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY5ZDdkMTg5YWEwNDdiZjAxNjI4NTMxMmJiOTZhNzRhNTZmOGFhYmI4YTQxMDMwZTQzYzNjOTg1YjdlMGNmYmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3ZGI4MTk2MDg4OWJkZjZmZDgzMDQ2YjYyNzYxNWMyNGM2NWIwNDU2Y2UxNTM5NGEyODQ0ZmZkYWYwZTIxZjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bd409515054f4f1ca6f339b2ccf78365",
+      "statement": "run-tests.sh 硬编码旧的绝对 skill 目录与 Node 路径，并依赖 daemon 和真实商品 761/763；package.json 只有 playwright 依赖，没有 test 脚本或业务 CI。",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L1-L5",
+          "version": "repo-lines-v1:sha256:2460e7a484481b58d45cc6518b2ae306bc4d587514048ec377e20ec51bc46417:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODNlYWU3ZTZhNGQzYzcxYmNjOTYzMjhjNTE5ZmJhMjk0MWVlNDg2OTY4YTZkNjMyMmZiMDhjZWI0NGUzZWZkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTIyZmFhNTM1YmQyZWEzZDUyZTc0MWVkNDU0NDM1YjdmZTQ5ZTgzNTg2ZTk0M2Q5OGQ4MmJiZmIyNGQxZjVjNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://scripts/run-tests.sh#L23-L31",
+          "version": "repo-lines-v1:sha256:df964e52b580ba0c0080f4b0e3c087831afb5d0031b046e8d5646800b869b4d7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjY1OTlkMmYyMzUxOWMxYmE5ODdiYjdkYzZmMThmNTBhZDg5NzVkN2IxZTE4MGYzMGMzMWE4ZGQ2NGVmMmYyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmIwYzFkOTA1Yjc0MzJiOWJkYmNhZmQwMjVlNGQ2Njg4ODQ4ZmZkN2MwNzZkNDRkNjZlZTE5ZTJkMGI2MTMzMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDc1YTQ5ZGJiYjU4MTAzNzcxMmU3YzYzMGY3ZDRmMmY1NjRlZjM0N2Y2MThhNzM2ZWFjNmRhNzE1ZGFhMGUyNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWNmNzdhNDQzNGE2NTYzZjJjMmQwNGQyZDFkODZkYjY4N2RmYTJhNGVmNGNmMzk1ZWFiZjJhNzgxYzEzYzU1NSJ9"
+        },
+        {
+          "resource": "repo://scripts/run-tests.sh#L4-L11",
+          "version": "repo-lines-v1:sha256:314c00b658af6cba9deb75f3b9fb8b10e3e94758bc1085a76d0d5c388a606541:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjMxNzQzYjcxYjQ5NGQyNmQzNWYwZDM4MzI1OTcyODkxMWYzMTgyYzYwYmFmMjFiNjk5ZTU3NTdjNWY2ZDMyYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFkNWU2NDgyMTA1NTJjZTRkNjU3ZTEwMzI3MjRlZjY2YzRiNzMxNGM0YmI3MmU0Yjk5YjVhNTAwZWQwNDdkMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzkyN2EyOGY5ZDBjOTE1ZjU4YTVjM2I2N2ZmYTAwYzBmMjNiY2I2MWQxNmYyM2FhYWM4MTNmMjk3N2Y0YWI5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmY0ODc4MmUxNTM4ZDUyMzA2NzA4M2IzYjg4NTRkMDUyYWMwZjkxYmIxOTljNWIwMjAwMzY4OTJlMDM5ZWMzYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T19:32:28.132Z"
+  }
+}

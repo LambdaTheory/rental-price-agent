@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/overview.md": {
+      "gitHead": "30c32170a2aa036f431e6b78becb8c2548ef0b75",
+      "sourceFingerprint": "sha256:fedcff1579c3a5aa4b716bc0dc7c3d0478f6faec81ac41384d17527c0e1c1988",
+      "pageVersion": "sha256:463e48b6b269c77d5c432a604c9437c5e90736bea877b2390cd5ab5e8a398aa7",
+      "completedBy": "claude-code",
+      "completedRunId": "96614f55-99ae-4dd0-ac7d-98ee33a2174d"
+    },
+    "/openwiki/operations/runtime-and-config.md": {
+      "gitHead": "30c32170a2aa036f431e6b78becb8c2548ef0b75",
+      "sourceFingerprint": "sha256:fedcff1579c3a5aa4b716bc0dc7c3d0478f6faec81ac41384d17527c0e1c1988",
+      "pageVersion": "sha256:7884988dfba5d978f7993c8bf35b6334be462f36ed1f960356ae6654c852cbd8",
+      "completedBy": "claude-code",
+      "completedRunId": "96614f55-99ae-4dd0-ac7d-98ee33a2174d"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:13b543f6b695b817a187a6c91886266f9c0785bc77207ea9ab3730121a2bff80",
+      "completedBy": "claude-code",
+      "completedRunId": "b29953d4-91b1-498f-acfd-81fbf2cfbab4",
+      "gitHead": "30c32170a2aa036f431e6b78becb8c2548ef0b75",
+      "sourceFingerprint": "sha256:762148c081df6c39338e8e3af753bd520520d4c4fb8c357bd85c4519a5130f4d"
+    },
+    "/openwiki/reference/daemon-actions.md": {
+      "gitHead": "30c32170a2aa036f431e6b78becb8c2548ef0b75",
+      "sourceFingerprint": "sha256:fedcff1579c3a5aa4b716bc0dc7c3d0478f6faec81ac41384d17527c0e1c1988",
+      "pageVersion": "sha256:21fce5fa996fe5ebe2ecbebe89944f7a3c31a8c98afc177f7542e26fc817794f",
+      "completedBy": "claude-code",
+      "completedRunId": "96614f55-99ae-4dd0-ac7d-98ee33a2174d"
+    },
+    "/openwiki/workflows/price-change.md": {
+      "gitHead": "30c32170a2aa036f431e6b78becb8c2548ef0b75",
+      "sourceFingerprint": "sha256:fedcff1579c3a5aa4b716bc0dc7c3d0478f6faec81ac41384d17527c0e1c1988",
+      "pageVersion": "sha256:7e2820655b2d75786390ec4fcb50f30da4679637e9ee2ccc375fa035ee62af75",
+      "completedBy": "claude-code",
+      "completedRunId": "96614f55-99ae-4dd0-ac7d-98ee33a2174d"
+    }
+  }
+}

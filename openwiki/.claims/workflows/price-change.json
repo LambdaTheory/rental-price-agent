@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7e2820655b2d75786390ec4fcb50f30da4679637e9ee2ccc375fa035ee62af75",
+  "claims": [
+    {
+      "id": "claim_3b94ff1cfe69464fae15e363a4de9080",
+      "statement": "单商品流程按 references/process.md 的 15 步执行：登录、解析意图、定位商品、读取实时值、生成 diff、人工确认、填写、保存、立即验证、记录证据、延迟验证和最终报告；镜像查询与回写在该文档中标注为尚未实现的 Future 步骤。",
+      "evidence": [
+        {
+          "resource": "repo://SKILL.md#L241-L255",
+          "version": "repo-lines-v1:sha256:bc8cf44c745a498dbd59f0d05194cc2f33a9505fe76b79320d730d8b53faf03e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhMTA0ZjJmNjY3ZDFlODViNThhZTRhMzMwY2M4YjhhMzdiNjU1ZjQ2ODA0YWU0ZjIyMGFkMGFhNWRjYTdjMTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYzU2OGVhZGRjYzQ4NDAyNmYxZTMyYWYyMmM3NWYzODUzNjJjZjJjNWMxZGQ5NjhjMDU5MmY1NzE5NTgzMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE1ZGEyYjFiNDY3MGQ4ZDczYTViZjdhZmMwYjAzMWE0MDA4MTFjYWZmMjgxMzE3MGI1NTgxMzEwMjcyN2RhNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExNDkyMGYzYWNkZDU5OWVhMjdjZTA3MjQ2Zjg4OTEwMmZkMWNlODMxMTA1NTAzZDZiZjYyYmU2ZDg1ZmEyZjcifQ"
+        },
+        {
+          "resource": "repo://references/process.md#L15-L173",
+          "version": "repo-lines-v1:sha256:8cdcf720008a58f3c23ff08868e39d8700b8b7d968a520933d89a5feb28d7084:eyJzZWxlY3RlZExpbmVDb3VudCI6MTU5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI2MTY4YTg0ZTM1ZDRmMWFiZDU5OTk2ZDM4M2UxNjViNzdjYjQxNTI4NjkzNWY1ZmNjMzliMTFhYTNhMDJjNzg1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIzNTFiNDgxZGZmZDIwNjhkOTYwNzVmMmNkMGQzMjI0OWM2ZGNkMzkxNGY1OGVkZDFlMTZiYjFkN2MwYWIyMDc0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiNThkODdlOWEwNzY1NDQxNjQ0NThhOGFkMjMxYWZmMTdmN2UyN2M2MzI4ZTIyM2YwNWI1MjAwNWVmNTFkYTJlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkNjZiYzIwMjE2OTU0M2M2YTEyMTEzYWZlMDM0NGRmZWNkMTdmYTcyMmJjMjQ5MDE3YzMxZjNkOTVlMGNkNjcwIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_1b7fc44a8d404a54b3cb0a3c05a94071",
+      "statement": "规格项和租期属于表单级变更，保存前只存在于当前页面；必须使用 spec-add-and-refresh 或 tenancy-set 的原子返回，并用 apply-current 留在同一页，结构变更后不能再调用 read。",
+      "evidence": [
+        {
+          "resource": "repo://SKILL.md#L114-L144",
+          "version": "repo-lines-v1:sha256:34a645cf30d3c485e22a0581f0de29712f6f760043e4b360070df8edf7f52664:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3ZjYzYTkxM2NiZmU3ZDI2MmIzNDkxYjYxODc2OGY0YTk3NDEzMTEwNzhmODYwYjFkMTFjM2RhMDU4MTIzNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIwMGNmM2JhMzUzYTBiNTMwM2I5MjEwN2Y3MTU5MmQ4Y2EwNjI5NDMzNmIxMDUzMTczZWIyZWZjZTUyYzE2ZGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhZDRhZjFhZTIzZmM4OGI2NTRhZWU1MjY1OWQxOTU4NGFiYjBjZjAyY2Q1MzA2Y2U2M2FkNTc1M2QzYjM2OTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIxZWIzOGRlNGZlYzRkNzRiOTgxMThiMjhkMjZlMGZmMDVlYWIyYjRmMGNhODI5NjcxY2UyNDkwNzE0NDA1ZjMifQ"
+        },
+        {
+          "resource": "repo://scripts/batch-runner.js#L277-L324",
+          "version": "repo-lines-v1:sha256:a37acd529d2e55a262f7177cb58589e171bbf66eabe738f643dcb8ba624ced17:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxYzA2OGVjYzZhNzgzMjUzM2E3ZWJkMmUyNjRhMmRlNWNkZDhlNGYzODU0YWFmOTRlMTdkMjM4OGI3MDVjZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyNTcyZjBlODgwYjdmMWY5NDk4NDUyMjJlNTlkMWFmN2ViMzA3YzczNDk0NTYzMGE3YTk5OWI1YWJmMDNkMTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiNWVjMzBjZTdlZTRkYTNmZjJiNzFkYTIxODcwZmZiY2UxOGE3Yjg3ZDE3MWU4N2MxODVkZTJmOGQ0Yzc4ZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQyZGFlNjA1ZmVjM2RlZDA3OGNmODg2NGQ5ZmNlMDJjNWZkODVjNjVkYTRmODM3Y2VmYzRhNGZhMTM1ZjVhYjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_efe7465298be4219871a7b4da5e3d086",
+      "statement": "批量 spec 支持 shared.tenancySet 与 shared.specAddItems；item 级 tenancySet 覆盖全局值，specAddItems 按维度合并去重，options.stopOnError 控制失败时是否停止后续商品。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/batch-runner.js#L169-L219",
+          "version": "repo-lines-v1:sha256:b1b7c867f554586e5556f4ad6c0b34d2e8f0073a99fcf07127abc23c0cc0131f:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0MWY1ZTllNWY0OTkwNzFkOWEwMjI4NDU4ZGMwMmFhYmY3NzQxMDNhNzI1NTgzOWJmZTlhOTUzY2EyMWY1NmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzOTk5MzAxMDlmZjllZTdlYjYxMzMwMjAyMmFmMDdhOWM3ODFiMjA5NDFkYTgyYWJiNWQ1NTk5MTQ5N2MwNzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhmZmJlNDVmNWQyODc5ZTc4MmNhYTZjYTE2YTYyYjc3NDNmNWRiYTg5OTI5Zjg1MTkyY2Y4YjJlNGQ4MjZmNDMifQ"
+        },
+        {
+          "resource": "repo://scripts/batch-runner.js#L429-L457",
+          "version": "repo-lines-v1:sha256:9cc9553abbba4c7e9ab854096c9f72d8be9f944c9722a059002ea306b6f89fce:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0ZmQ4OWY0ZmE0NzYzMDk5OWZjYzNjODIzNDRlODJhMDI5NTIxYmFkODFiNTI3ODUxODg3YTgwNjg4ODRkNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxMzQ1MTgwMTA1YjBjNjZhNzdkYWQ1MWJiMzc5MDFhMzczMmM5NjU0YmE0ZGUzOTgxZjgxZTE4MTc1MjQ4YmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkNjQyMmJlNzQyZmYxNDRlMDIwYjE2MzlkOWZlYzY4Yzc3MjVjOGNjZWNkNWU2M2NmYmU0NTE1NmY5ZTQ5ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5YTFiOWU4MmJiYzg1ZjQyYjQyOTc1ODVlODkzZDMyZGViNjNlY2Y1NjkzNmJhOTdlYzg4YWM1MGFhNTgwYmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6931621fb1084c10a102b38e9f4fda64",
+      "statement": "批量 preview 对含表单级 setup 的商品生成 (setup) 错误 diff 并以非零状态退出；execute 除非显式设置 options.confirmFormSetupWithoutPreview=true，否则拒绝执行这类批次。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/batch-runner.js#L221-L249",
+          "version": "repo-lines-v1:sha256:f8d97108a31b4ade73d194f24e059737618ebe43ec1d48af9d9c35f0cc4343e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxYjQ0OTU5NjE4YWFkMjkxYWE4Y2FjNzVmNDU0NjQyNGQ4NjQxZWZiOWNkZWZjZDM2NWU5YzhjYWIwNjMwMTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmZDE0NjE4MTZjM2M0MjcwNjNlM2Y4YWRjZjM0ODdiOWMzMzc4ZjdmNTU0MTc1YmIzNDMzYzliMmQyYTVhMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1NDIzMGI3ZWRiMWI5ZDI4NDBkODY0MTE3Yjg4MzUyZjNkMzIxMGU0YmQxNjVkMjhiYmQ2YTA5OTllMjNkN2YifQ"
+        },
+        {
+          "resource": "repo://scripts/batch-runner.js#L373-L431",
+          "version": "repo-lines-v1:sha256:765f8bbe1f7ae1a6147ce747574b8176860f18394d257848b6272eac7e2890ff:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5MGQ2YWEwOGFjMmRlMDZhMGE2MWM3YzVlMDJlZjM2ZjQzNTc2MmIwMWU1MzYwNDY2YjM4YmJmNTA5NTNmY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2ZDMwM2ZmN2QwYmFjMzYzZTk5NjVjZWQwMTg2ZmJhNjQ2ZDM0NGQ0ODQyMzEwMGIwYThjN2NiMTQyODM3ZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0M2Y4ZGNhOTgxMmQwMDk2NDE3YzhjMWMxMTQwNWYxOTVkOTBjMThhZmJhNTZiMDMwODU2MmU5ZDcxZTM0YWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMxZjgwMWNkOWQzZmNkMGYxNTNkYzBhOWI4Y2UwMWVhZDYwODI0NDZkZWRmZjVhNDY2MDFmNjJmMTA2MjU4OTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a59dd9baa2104d8d85d17f9f31d82cf3",
+      "statement": "批量状态记录 completed、verifyFailed、failed、current，整体状态可为 completed、completed_with_mismatch、partial 或 stopped；resume 跳过已完成商品，delayed-verify 把状态更新为 delayed_verified 或 delayed_verify_partial。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/batch-runner.js#L429-L541",
+          "version": "repo-lines-v1:sha256:d8d75cc32991676a7f7c60c0063d7c816f58f71758f441927b1cf9f8a158a180:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIxNGZkODlmNGZhNDc2MzA5OTlmY2MzYzgyMzQ0ZTgyYTAyOTUyMWJhZDgxYjUyNzg1MTg4N2E4MDY4ODg0ZDZkIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlMjJmYWE1MzViZDJlYTNkNTJlNzQxZWQ0NTQ0MzViN2ZlNDllODM1ODZlOTQzZDk4ZDgyYmJmYjI0ZDFmNWM1IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIwZDY0MjJiZTc0MmZmMTQ0ZTAyMGIxNjM5ZDlmZWM2OGM3NzI1YzhjY2VjZDVlNjNjZmJlNDUxNTZmOWU0OWYyIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI4MWNjODdkNmViMzA1MzAwYjE2YjgyNjM5NDkxNWZkMzU1ZWU2MDljMDE5YTczNzUxYjQwNmNlYjZkZTlhM2Q2In0"
+        },
+        {
+          "resource": "repo://scripts/batch-runner.js#L475-L491",
+          "version": "repo-lines-v1:sha256:01d9e6ab5a32395493a039ebb9d2098aa47e8823d547077f47b6709e28f72c83:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmYzI0MmUzMjAyZWVmNGUyMzIxODE5ZDIxZGRiYzMxMTRiZDk3ZDc5ZDkwYjU2ZmE3YWRjNjUyMDgxMTRhMzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkYjY1MTlmNjllZGE0NmZlZDc3NDcyZmNmYmQxYTRiMjE1YTc0MjNkMTczZjE4ZjAzM2E2MTBlMDk0ODFlYWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzODYxYTNjZTk4MjYyM2ZiNzE0ZTlhNjY1YTFhMDJmNjVhNTMyMWVmMmU1OTUwYTY3NDIyYTUxOWZiNTY1MDgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ab34e1895673425c80e954e716ed3c25",
+      "statement": "rollback 用批次记录的修改前 currentValues 生成反向变更，先调用 preview；只有 rollback --confirm 才执行，并在执行后回读核对。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/batch-runner.js#L615-L717",
+          "version": "repo-lines-v1:sha256:7f002eb67e7416f5a7f7b30ad918f7f1fc4dccdfe64b4a3736aa74d3dcbc1b6d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiMDE0NzI0M2I0NWZkYWY5ODFhNzQ0NjliYzFmN2I1NGI0YmY5ZGRiOWRiODI5NmE5YmJiM2VmNGZjMDFlZDU4IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlMjJmYWE1MzViZDJlYTNkNTJlNzQxZWQ0NTQ0MzViN2ZlNDllODM1ODZlOTQzZDk4ZDgyYmJmYjI0ZDFmNWM1IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIyZGU3NmJkOWNkMGI2N2E1Zjg2MGIzYjYyMWJhOTU2OTFmNDUwYTNhOTg5YzViYzhkMTMzZDQwODQzNWNhZWY4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlYmRjMzE4M2VhOGJhM2M0NWYzNDEzMTA5OGY4NTU1ODVhMTUzYjRiMGZmYjg5M2FmODllZTU2YTcxNzM3MDg0In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_f043b2aad6a54dc68feb2487d1c6b662",
+      "statement": "镜像回写命令 writeback-state 要求批次状态为 delayed_verified 且没有 failed 或 verifyFailed 项；从原始 spec 直接回写的 writeback 命令已被禁用。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/mirror-search.js#L244-L257",
+          "version": "repo-lines-v1:sha256:dcc6d0a760cc0635b81ef9e14659a5c622e58443de1f77dbffec45afbb879063:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwYWZiNjQxZTQyOTUzZjIxMmQzYWViODc3MjVhNGMwYjYxYWM1OWM3Zjk4MDdkZjdkNWJiMTNkMmZjODhhYWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhYTY4NzhmZDc3ODVhYzVhM2Q0ZDgzZjk4MjFjOGM1YWNjYzE2M2JjZTYyNDlmMTg2MDUzOTQwODVkNzAzOWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhYzhiM2MxMGVlMzFhMzI1ZDdjNDhlY2I4YjI4MWQyM2IzMWYxZDA1YjM5NmY3MzFmODJlMjg5YjY4YTMzZDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3ZGI4MTk2MDg4OWJkZjZmZDgzMDQ2YjYyNzYxNWMyNGM2NWIwNDU2Y2UxNTM5NGEyODQ0ZmZkYWYwZTIxZjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_abca93cf74574104a21aa9c47da86997",
+      "statement": "平台回退只在镜像搜索返回零结果时启用，顺序为 platform-search、过滤受保护商品、用户选择、batch-read、再构建批量 spec。",
+      "evidence": [
+        {
+          "resource": "repo://SKILL.md#L299-L321",
+          "version": "repo-lines-v1:sha256:f259fea34a8a131d5d0b914600ab96971e9e355fbbf78e782ff91395be9dcb80:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjN2ZlYzY3NzExN2EyYjE0OWE5NTk5MmExNDM3NjM4MTE0ZjQ2NTUzN2MzMjhiZThlMzM0ZDM0MjZjYzhkMjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhMzRkOTQ0NmJkOWY3YTBkZGI2YjUzMTQyYTNlYjBiM2Q1ZDYyMTljMDE5ZmIzZGZhYTBkOWMzOGQwYTEyNDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjNDBlMDY5ZjU4MWRiOWQ0ZWZhNjVmODQ3ODg1YjU5ZDU4MTZkYzY1OTQ5NDQwZWFmNWI5NjQ5NWE2ODBkNjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fe9d9f0e74d144b681737f7a63261171",
+      "statement": "受保护商品过滤会排除名称以 MQ 开头或含 0.01/0.1 链接价的商品，并在 excluded 中给出原因。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/mirror-search.js#L105-L134",
+          "version": "repo-lines-v1:sha256:c15e38dd6a3dbf4d5d7265578bb6b3fefb3f2be5f427df08b39df4cb74372c4a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3YzRhNjE2ZDNhODM0ODEwZGU3ZWFlYzkwZmIzODJhOWIyYzgzNmY5N2FjMDVmMDJhMjI3YzgzMTEzMzQxNmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhN2I5MTVkMjdmOTYwODU0NWU2YTBkOGNlOTk3MTk0YjNkMzM5OTA1OTFjYWFkMjBjZmRjMjllMzMwNTMyMDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY2YTM0ZDdjODgzMzZjYThjNzEwMWIwZDMwNWM3NmVlMjk0ZDRkMjc1YmExNGQ2OGNkMmY0OGVkNGMzZTRmOWEifQ"
+        },
+        {
+          "resource": "repo://scripts/playwright-runner.js#L816-L842",
+          "version": "repo-lines-v1:sha256:feb6025f65b36bd5241aca0cf4db558eec61a0c157219470d36591794e1e7098:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0NzJlMjI5NzM1ZjE2ODcxNWQyZWMxNGU4MDE4YjA4MTZiZDIzNjYwZjZmZGY1NmU2M2E3Yzk2MWJhNGExZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE0NzRhZWM2ZTVjOTQwNWYyZjc5OTdlMzI1OGQyY2E3NDgxZDE4YWJkYjM4OWY1MTA5NTFhN2IyZTRhOTBjZGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkNGE1NjA3YjhiZDE0ZjJkMzNjMjE4OWMwODM3NDg4ZTY4M2Q4MmI2MTAyOTVmMGE5N2VkOWU0NWIwMTU5MTYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T19:32:28.132Z"
+  }
+}

@@ -2,6 +2,8 @@
 
 基于 Playwright 的 SaaS 租赁平台改价 Agent Skill。用于在没有 API 的后台系统中，通过浏览器自动化完成商品价格、库存、规格的批量修改。
 
+> **状态：已停更**（最后提交 2026-06-25）。本仓库只做最小治理补齐，不再主动开发；文档只描述现有实现。
+
 ## 能力
 
 - **单商品改价**：读取 → 预览 → 确认 → 填入 → 保存 → 验证
@@ -43,7 +45,10 @@ node scripts/playwright-runner.js daemon stop
 
 ```
 rental-price-agent/
+├── AGENTS.md                   # 仓库协作约定与记忆归属
 ├── SKILL.md                    # Agent 工作流指令
+├── docs/adr/                   # 架构决策记录（MADR 4）与索引
+├── openwiki/                   # OpenWiki 首页与架构/流程/运维参考
 ├── config.example.json         # 配置模板（复制为 config.json 后填写）
 ├── .env                        # 凭据文件（不入库）
 ├── scripts/
@@ -73,6 +78,14 @@ rental-price-agent/
 - `config.json` 使用 `${VAR}` 占位符，运行时从环境变量解析
 - 所有写操作需预览确认后才执行
 - 每次修改后自动回读验证
+
+## 文档与治理
+
+- [`AGENTS.md`](AGENTS.md) — 仓库协作约定、停更状态与记忆归属
+- [`docs/adr/`](docs/adr/README.md) — 架构决策记录索引（MADR 4）与本次治理审计
+- [`openwiki/`](openwiki/index.md) — OpenWiki 首页：快速开始、架构、流程、运维与动作参考
+
+本仓库为个人仓（`Newoahil/rental-price-agent`）。按 Mylords ADR-0021，项目记忆随仓库走；本轮治理只补文档与索引，不改业务代码。现状清单与最小补齐项见 [`docs/adr/README.md`](docs/adr/README.md)。
 
 ## License
 

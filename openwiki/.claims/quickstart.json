@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:13b543f6b695b817a187a6c91886266f9c0785bc77207ea9ab3730121a2bff80",
+  "claims": [
+    {
+      "id": "claim_5b1a6704c55f469986f7492f15bd426c",
+      "statement": "README 将项目定位为基于 Playwright、面向没有 API 的 SaaS 租赁后台的改价 Agent Skill，能力包括单商品/批量改价、规格与租期管理、审计与回滚。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L1-L14",
+          "version": "repo-lines-v1:sha256:bf45c22621f4c27c9ad2911eebb048d7f69baecce64f27f5dd7ac19f73c71393:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwYzA1NTcxMmU3NGRmYjA0MjRmYjc5MDAwYWQ1ZTQ4ODdjOTJjYzcwZmFiMDA1NWExNTk0N2U4OTRiOGRmNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljMzk5M2I0YTE3YmJlMjhjYzNmZjRiZmZlM2Y5ZGYzY2Y0NWE0YjMwZWIzZTgwMTc4ZGE5YzdmODhjNTkwYWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwOGQ5ODlhY2Y2YTZjZjgxMzk5ZWNkMzYxNzRhZWM2MDZhOTNjM2RlODZlZjkyYTk4ZjdhNWQyNTNjNzRkOWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c10473f84b33445c84accf129af5db24",
+      "statement": "最短可用路径是 node scripts/init.js、daemon start、向 daemon 发送 read 命令、daemon stop，其中回归测试固定使用商品 761。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L16-L42",
+          "version": "repo-lines-v1:sha256:4c6574c35741da252d2c05bf5a66586d04a41c13f7ed7e70f7aca1d06228d0be:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFlZjk2NWQ3Y2EyMjdlMTg1MDQ4NGFmMGM0ZjU1YzI4Yjk5Nzg3NGZhOWQ1YWMzNWRlNzFkZjUwMDNkOTAyY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYzU2OGVhZGRjYzQ4NDAyNmYxZTMyYWYyMmM3NWYzODUzNjJjZjJjNWMxZGQ5NjhjMDU5MmY1NzE5NTgzMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4MjkxMjA1ZGI1NjNjMjJlODk4ZTRlZDQwZmViNzY0ODVjNzEzOGQ4OWFjOTQwYWYxNDEyYzc4ZWQxYjM3ZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljYWY3MmY5MDU5ZjE0NzU5NzgyMGY3YjkzNmVjMTdiYzZkZWIzZDczNzk5NWI4ZWNjY2QxY2I1ZmI3MTgxNzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d7cf1966405a4c078087c5d529b84e5d",
+      "statement": "真实改价必须先展示 diff 并等待用户明确确认，保存后还要回读验证，不能跳过预览直接提交。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L75-L80",
+          "version": "repo-lines-v1:sha256:d311948048ff5d8069fb59842e610a60466f186bb18966998af789164c193e12:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTFiNDFjMTg3M2M0NzY5YjVhYWNhNDdkYmU2ZGZlNzU4OTVlZjJlYTY0OGNlOTgxMWI2ZTgwZjk1YTMxNzM0OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQ4MDgwMzM3NmE1ZmFmYjZlYzk5OTE4NTAzNmEwOTA2ZGY3ZDU4ZTA5MjkwZTJjNjg0Y2MxNTEwYmZkY2VlMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTBhZjczN2JlZjc3MDgzNGY0Y2EzYmMzZDllMGI4MTNiOTExNGM4MjEyZWIyZDdkNzA2OGI5NGYxNGNjZGY5MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTE3YjEzZjRiNTlhYWE3NGE4YWI5NjYyZGI3NTI1NzNiODM4ZTA1Nzc0ZjA3NDdiMjVkNzA1NDI4OTg0OGEzYiJ9"
+        },
+        {
+          "resource": "repo://SKILL.md#L241-L255",
+          "version": "repo-lines-v1:sha256:bc8cf44c745a498dbd59f0d05194cc2f33a9505fe76b79320d730d8b53faf03e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhMTA0ZjJmNjY3ZDFlODViNThhZTRhMzMwY2M4YjhhMzdiNjU1ZjQ2ODA0YWU0ZjIyMGFkMGFhNWRjYTdjMTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYzU2OGVhZGRjYzQ4NDAyNmYxZTMyYWYyMmM3NWYzODUzNjJjZjJjNWMxZGQ5NjhjMDU5MmY1NzE5NTgzMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE1ZGEyYjFiNDY3MGQ4ZDczYTViZjdhZmMwYjAzMWE0MDA4MTFjYWZmMjgxMzE3MGI1NTgxMzEwMjcyN2RhNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExNDkyMGYzYWNkZDU5OWVhMjdjZTA3MjQ2Zjg4OTEwMmZkMWNlODMxMTA1NTAzZDZiZjYyYmU2ZDg1ZmEyZjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e2974185f28b4a0facfadab519701124",
+      "statement": "批量路径为 mirror-search batch-spec 生成 spec、batch-runner preview、execute、status、delayed-verify，最后用 mirror-search writeback-state 回写镜像。",
+      "evidence": [
+        {
+          "resource": "repo://SKILL.md#L257-L269",
+          "version": "repo-lines-v1:sha256:d0022b1698bedff5362a352c514cee0b4a06812d4fd7bbc26192c1bf7e4d0bf3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjMmE0NjA5ZDM4MTg2ZTBlMmE1MjAyMjE4MWYyMzZlZjUyNmViMWFmODk4MzdiYWMwNWZkZmJhOTg4MmZiM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYzU2OGVhZGRjYzQ4NDAyNmYxZTMyYWYyMmM3NWYzODUzNjJjZjJjNWMxZGQ5NjhjMDU5MmY1NzE5NTgzMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0OWUyMjA4NGEwOWMzNmMxMWZhZjRiYjk2MTIxNzI4MjZlYjhiMTE1ZjNjZTIxYzI3Y2Y3MDQ5NjYwNDM1NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5OTMyNjA4OWNjMDc0OWQ3MDQzZWU1YmIzNzBlZTUyY2NlN2JjM2Q3ZTdlZDFmZTEyMGEwMTI0MTA0Y2NkYmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ebaa38b7dec6479984c0acf4bcb7797e",
+      "statement": "含 tenancySet 或 specAddItems 的批量表单级 setup 会使 preview 被阻断，execute 也需要显式的 confirmFormSetupWithoutPreview 才能执行。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/batch-runner.js#L221-L249",
+          "version": "repo-lines-v1:sha256:f8d97108a31b4ade73d194f24e059737618ebe43ec1d48af9d9c35f0cc4343e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxYjQ0OTU5NjE4YWFkMjkxYWE4Y2FjNzVmNDU0NjQyNGQ4NjQxZWZiOWNkZWZjZDM2NWU5YzhjYWIwNjMwMTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmZDE0NjE4MTZjM2M0MjcwNjNlM2Y4YWRjZjM0ODdiOWMzMzc4ZjdmNTU0MTc1YmIzNDMzYzliMmQyYTVhMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1NDIzMGI3ZWRiMWI5ZDI4NDBkODY0MTE3Yjg4MzUyZjNkMzIxMGU0YmQxNjVkMjhiYmQ2YTA5OTllMjNkN2YifQ"
+        },
+        {
+          "resource": "repo://scripts/batch-runner.js#L429-L431",
+          "version": "repo-lines-v1:sha256:ac877730f3a9347eeeacd21e975fc871bcd4cc53df5e429495244dbcf0c9fb3b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTRmZDg5ZjRmYTQ3NjMwOTk5ZmNjM2M4MjM0NGU4MmEwMjk1MjFiYWQ4MWI1Mjc4NTE4ODdhODA2ODg4NGQ2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDZkMzAzZmY3ZDBiYWMzNjNlOTk2NWNlZDAxODZmYmE2NDZkMzQ0ZDQ4NDIzMTAwYjBhOGM3Y2IxNDI4MzdmZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGQ2NDIyYmU3NDJmZjE0NGUwMjBiMTYzOWQ5ZmVjNjhjNzcyNWM4Y2NlY2Q1ZTYzY2ZiZTQ1MTU2ZjllNDlmMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzFmODAxY2Q5ZDNmY2QwZjE1M2RjMGE5YjhjZTAxZWFkNjA4MjQ0NmRlZGZmNWE0NjYwMWY2MmYxMDYyNTg5OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_90ba7cd2a79c432a992ead448d960b2c",
+      "statement": "凭据通过 .env 或环境变量提供，config.json 由 config.example.json 复制，config.json 与 .env 都不进入版本库。",
+      "evidence": [
+        {
+          "resource": "repo://.gitignore#L1-L5",
+          "version": "repo-lines-v1:sha256:9d7acaa49e5417b9294f74d3fa1f25a53fa6e7986bf80094b85a85f6d101d771:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODUzYmRiOWU0YzQzMGJiNDZmMDUyODlkMGQyYzM3ZDZiOTkxMjhmNzhhYjgwZDRmYTkyOWM1MGFmNzMzYmU5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjA1ZjRhZjY5ODQ0YjQ0NDhmYWI5MTlkYWU3M2FmODAxODExZDE1M2M0NzMyYTQxMmM5ODg1NTgyMmNkZjhkZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWVjNjYyM2Q2NjdlYWI4MzJhM2I0N2E0Y2FmMjNiMzdjY2M4OTQyN2U5Y2Q5YTk5YzllNGRlNDU4ZTI4NzYzOCJ9"
+        },
+        {
+          "resource": "repo://README.md#L18-L28",
+          "version": "repo-lines-v1:sha256:8e8df95bda6b39dd01ba61ee8e405a1b47b68787fa387fc51e53524154b94629:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiZWNkYmVmNmRjYmFhOGJlNWVlYTBhZDFkOTE2ZjY2NzFjMTlkNDJhNzc0OTJjYjBhOTlkNWM3YTA4ZDM2YzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYjQ5NjRhY2Y5OWY3ZWQ0NWM0ZTEyODYxZTk1Y2E2NzJkMTllNWVkOWUwYjA3YTY2MmEzZGMxZDRkYTMzMTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgwOGQ5ODlhY2Y2YTZjZjgxMzk5ZWNkMzYxNzRhZWM2MDZhOTNjM2RlODZlZjkyYTk4ZjdhNWQyNTNjNzRkOWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA0ZThjNWFhZDhjYjI4OWVlNjUxNDFmODQzYmFlM2ExY2NiYTFkOTVlODMxOTQwYWQyNzU5MjZiMjdiOTdiMDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b194455e157440bb955ded3850d895d8",
+      "statement": "受保护商品过滤会排除名称以 MQ 开头或含 0.01/0.1 链接价的商品，并在 excluded 中给出原因。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/mirror-search.js#L105-L134",
+          "version": "repo-lines-v1:sha256:c15e38dd6a3dbf4d5d7265578bb6b3fefb3f2be5f427df08b39df4cb74372c4a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3YzRhNjE2ZDNhODM0ODEwZGU3ZWFlYzkwZmIzODJhOWIyYzgzNmY5N2FjMDVmMDJhMjI3YzgzMTEzMzQxNmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhN2I5MTVkMjdmOTYwODU0NWU2YTBkOGNlOTk3MTk0YjNkMzM5OTA1OTFjYWFkMjBjZmRjMjllMzMwNTMyMDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY2YTM0ZDdjODgzMzZjYThjNzEwMWIwZDMwNWM3NmVlMjk0ZDRkMjc1YmExNGQ2OGNkMmY0OGVkNGMzZTRmOWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9bccce0abbea497889fc96e12d0a51e0",
+      "statement": "README 新增「文档与治理」入口，指向 AGENTS.md、docs/adr/README.md 和 openwiki/index.md，并声明本仓为个人仓、项目记忆随仓库、本轮只补文档与索引。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L82-L88",
+          "version": "repo-lines-v1:sha256:00045d5d6a96b46c44caea1d403967f384d2dd2a41a1494c12bffc19fad6eb67:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWJjMGUzNzYxMjdiZDZkODFiYzdiZjM3OTMzMzA0YmVjZWUzNTc3MjE4ZGNmZWMxNjMxOTgwNTM1NGUxMGIzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhiZDE2NjBjZGJjNjM4ZjVlNjMxMDA2OTAxYzEwMmRhMzg1ZmI5YzQ4NjNlNTBhMThmN2NlMjQ1YzEyMmZlYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjQ3MWI1MDkwYjgyMTcyNjBiNGUyN2ZkNmI5YWZhMzBkOTA4YTQyODVmYWU2YjVhYjg4ODc4YzAxMDFkZmNmMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTE3YjEzZjRiNTlhYWE3NGE4YWI5NjYyZGI3NTI1NzNiODM4ZTA1Nzc0ZjA3NDdiMjVkNzA1NDI4OTg0OGEzYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d510d1637c37417ab035a347403f28cf",
+      "statement": "AGENTS.md 记录停更状态、回归测试仅用商品 761、按 Mylords ADR-0021 记忆随仓库、文档入口与变更验证规则，并保留 OpenWiki 受管区块。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L1-L30",
+          "version": "repo-lines-v1:sha256:5aa54b07a4c94059fa7ece53bdf62239063dbb2813c41fa0d1e657cf399e152d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjN2Y0NDA4YTJmOTM4NjU1OGZmNGJiYjNlNDM4NTZiNTE2Y2I4NzNjOWRmNGM0MGVlY2Q5YzhlOGY3YzRlMWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmMTgwZjljMTI2OTAzYmNjMzMxYWE5NTQ1NmU0OTQ0NGE3ZDRkMDExZThhMmE4M2Y1ZGM4NzAyMzkxODEyZDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhZmI5NjA2ZjViMGQ4ZjYzNGIyNjAzNzhkNmVjZTI1M2I1YzE0NDdhOWJmMWQwNDkzNDk0NDBhOGI1ZWJmMDkifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T19:48:46.507Z"
+  }
+}

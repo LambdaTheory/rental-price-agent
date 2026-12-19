@@ -17,3 +17,7 @@ yarn-error.log*
 
 .DS_Store
 Thumbs.db
+
+# OpenWiki：定时更新 workflow 对停更仓无需启用；本地 run state 也不入库
+/.github/workflows/openwiki-update.yml
+/openwiki/.run.json

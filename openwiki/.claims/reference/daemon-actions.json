@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:21fce5fa996fe5ebe2ecbebe89944f7a3c31a8c98afc177f7542e26fc817794f",
+  "claims": [
+    {
+      "id": "claim_254d0c02831a425788c2308f0bc337f6",
+      "statement": "daemon 的 ping 动作不触发浏览器初始化，其余动作都会先确保浏览器已启动并保持登录。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L1033-L1041",
+          "version": "repo-lines-v1:sha256:cf3246911e9fb72f175f3ca5bac63d08f9580d0c7ac251c2625dd8b1cfd5575d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmQ5NWQ1NWMzMDlmNWQ1NGYwZWEyMmFjMWQ1MTI3MDQ1ZmQxOWQ1ZWM1ZjU3NDc2ZTQ1M2M1MzY5NTljMjJhYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2ViNzAyNTc1OTNkYTA2ZjY4MmEzZGRkYTU0YTlkMjYwZDRmYzUxNGY2NDUyMzdmNWNhNzRiMDhmOGRhNjFhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjUxNWU5MWI2OTUyODk4Yzc2MDNkYmI2YjVhNDI1YTM3M2FjMGViNzI3MjgzZmY1N2RjNDBjMzIzNGE3NTc4OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGQ2MDNmNGFkNGY0ZjY2YTU0ZTU5MTdkOGRmMjA5NjI2M2IyYzk5NWU1YWI5NWYyZWZmN2U0YzliNDFmODIyNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d33cbe750e514812bbf102ef2ebb01da",
+      "statement": "apply-current、tenancy-set、spec-add-and-refresh、spec-refresh、spec-remove-item、spec-remove-dim 在不传 productId 时必须同时提供 allowCurrentPage=true 和 expectedProductId，且当前 URL 的 id 参数必须匹配。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L1048-L1136",
+          "version": "repo-lines-v1:sha256:e2e77bbfc5cee415e6b4549e2cd38ab77451c1a97645c69235a14aff04f131ce:eyJzZWxlY3RlZExpbmVDb3VudCI6ODksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlODRjNzI2NjM4M2VkM2IzZTVkMGJkMGJkZjQ5OWNmY2QwNzUxZmQyZjAxZWJhOTZhMGNkYjIwOTY3YTNmNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MTlhNmRjYzA0ZTIxM2EzYzdhNzdhNDU2YjAxZTc2ZDFlZjc4Y2QwMGJiZWMxZDhmODE0NThmZTkzZWRjNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzN2U5NmUzY2JlMGQ4ODM0YTUyZTQxNjUzMmZiMzI2OTJhZmM0ZTU3NGE0ODBiZGQ3ZWI1MWQyZTVlNWU3NmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5MzNmOTM5YWYzYzg1MzNjNWJhNDFlZTg3MmQ0ZmVhZjM1YTg1Yjg1ODY1NGJmMjdmYTAzMjY2MGViMGQ5N2YifQ"
+        },
+        {
+          "resource": "repo://scripts/playwright-runner.js#L77-L87",
+          "version": "repo-lines-v1:sha256:6d30bd778a446cb601fcd1198f2acfc755fd4a88c8ea058cbf952c6e100bfcfe:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1YTRlMTZjODE3ZGZjYjE4OWYyNWMzZDNkNzEzZmIwMWIxYTEzMTg0ZWIxZWI0YTk2OGUyYWZkY2UyMjkzYTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiYTFkNTNhNDAxN2M2MjZkNWQwMWVhYzZiZWM1MzJiMmEyODlkY2Y3MDU2NjE5ZTJhNjQyZmJmZGIwYzgyNTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4NTU2MGM5MDIwZWQ0YzUxYTJjYzY0Y2RlZWU5OThmOWJlZTE4MDJjNjMxYjQ3NDdiNDBhODM3NDMxZTM4NjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_198ee0ea86634cc39e1ea28a49bafcb8",
+      "statement": "read 在显式请求 fields 时，选择器缺失或元素找不到会把状态降为 partial 或 error，并在 missingFields 与 warnings 中给出字段级原因。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L181-L239",
+          "version": "repo-lines-v1:sha256:a690c81b4b0ec95c6ec11c71efdf73164f773b20762cdf165c89392f7c8d269b:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyYTkxOWFiYTc2MmViZDFiMGQ1ZjAzNDJkNTViOTFjZDJjZGMwNmM3ZWIxOTJkYzZhMmQ3NjAzYmY4ZTY1ODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMwNTE3Yjk2YmIwZDhhNDUxMTMzNzQ3YTkxOTQzN2M4YWFjMTM5OTk4NDY1MDczMWY3ZGZmNTNjYmY3YWZlYjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3YTQ5YWMzOWQ2MTgwODZkZDczMWE5Y2JlNjdkYmY4ZGQ3MWE2NmFlMzMyOWFkYTdhNTY0NzUwN2ExOTk1MjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a32135ebe8fc47cc9a3a328d6b08917f",
+      "statement": "spec-add-and-refresh 在一个调用内完成预检、添加、刷新和后检，任一步失败返回带 step 的 error，成功则返回刷新后的 specs 与 values。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L1071-L1122",
+          "version": "repo-lines-v1:sha256:5ee63d3f03eb8601b7f558a9e2ef3795990b62ca707ff7fb232b6cb717ffa4eb:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5Y2Q5ZGIyYTExM2JmMDJmOTZhNThiMmQzNTdhNjFhZWM3YTZlYTVmZjM2MWIwYzcwMDY3N2M2ZGYyM2VjMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MTlhNmRjYzA0ZTIxM2EzYzdhNzdhNDU2YjAxZTc2ZDFlZjc4Y2QwMGJiZWMxZDhmODE0NThmZTkzZWRjNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc3MTExOWM3MGViMmQ2NmMyMzJmZDFjMWY3ZjA5NDllMTNjZGIwOGU3NDVmMGM1NDlmMDc1YThiNzliNTc3ZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ4YTlkYmU1ZWJjMTVlMDNhZDk2OGU0NjkyZWJjZjIzMTNmZGUwODUxZjRhNGE4YmJmMjZmOWRjMjAzZDNlMGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d1ea3644a9134444b5ae3dc620e26e89",
+      "statement": "tenancy-set 会打开租期弹窗、重建并填写天数、保存、刷新规格表，并返回当前页的新 specs 与 values。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L1130-L1136",
+          "version": "repo-lines-v1:sha256:be907c9bf852b338bf2942ec7140d209c7b31aa238abb729e79bbb59c0f2f85a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYzOGIwNmVlMjdhMjA4N2I5NWI3MTEzYzFhMTI2MjNhNmE1N2ViZTRhODk1MzlmMTRmMTc2MjY2ZjExNWNlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQxOWE2ZGNjMDRlMjEzYTNjN2E3N2E0NTZiMDFlNzZkMWVmNzhjZDAwYmJlYzFkOGY4MTQ1OGZlOTNlZGM1NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQxMjRkYjM2YmJhMjgwZDY1MGViMjhhMjc1NzlhZDU0ODBlZWM4ZjNmMWI0Mjc5NGM3MDVhZTAzMGMxMWJjMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODkzM2Y5MzlhZjNjODUzM2M1YmE0MWVlODcyZDRmZWFmMzVhODViODU4NjU0YmYyN2ZhMDMyNjYwZWIwZDk3ZiJ9"
+        },
+        {
+          "resource": "repo://scripts/playwright-runner.js#L517-L584",
+          "version": "repo-lines-v1:sha256:32e0a092e0f88ac06d0cfdd281506462fa7af2ccef1e9533faffab83b0676209:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxYWRlMmRhYTNkMTY0MjFmYmE4MzdmM2UzNTc4NmI1ODBlYzEwMjBkNzVhYjU1M2UyYTkyNzk3YzMxMDY0MTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNiMmM3MGZmNGM1YjRjMDU4YTcyYzQ1ZjQzYjU5MmM4OTU3MDBmZTM4MTM3OTFiNmI3MzVkYjM1MjE2YjVlNDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVhMTVkYjg3ZjQ2ZTU4ZDc4Yjg0NDZkN2ZiYTk3YjMxMjdlZjk4YTRhYzkyNzEyMDk0ZGM5ZDMwM2Q0NGU4M2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_81fff890c76545f980c9178f55fbf605",
+      "statement": "delist 只有确认对话框被实际点击且复查不到商品时才返回 ok；copy 无法确认新商品 ID 时返回 unknown，并标记 sideEffectPossible=true、retrySafe=false。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L651-L683",
+          "version": "repo-lines-v1:sha256:e994ab4af8a3bfe322df004a4c5c35d53dfc33ed43e57ef200b493463f3824f5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhOTU3ZmI1ZGIzZWQ1YWJlZDg1YTZmM2Y2NDg2YThmNjczYTMwNWI1NmM2MjM2MzZmZDM2ZDYxODE1YjMxOTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMwM2Y4NGMwNDE2ZmFmOTNjZjgxNGQxYzY2MTI4YTU2MGYzNTQ4MDQwMjRhM2VjM2E0ODE0NTk4MjEyNzY2OWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllY2I2ZWJjNGNlYmVjNTJiY2VjZTJiMGYwYWZmNmVkMTA4ZjdiMTVkODk0ZWE4ODZlZmIyNzk5NTZjYTVhZTkifQ"
+        },
+        {
+          "resource": "repo://scripts/playwright-runner.js#L686-L717",
+          "version": "repo-lines-v1:sha256:f55f2a2bdc74a982fc49bc4d2e3fea468a581f54e4c4032e986dfc8c455f4beb:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2ZDgxOWI1OGNlMmQ4ZDkxOTkzYTlmZDlhMmU3ZWVjNGIxYmE5ZmMzNWI0OTI3ODQxNDI2OTc5Nzk2ZmZjMGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwNWJlMjk3ZTQ1MDQ0ZmFjZDVmNGU1OWZiNjQ4YWMwMWM5M2Q3OTcyMzcxOWM0NTEyOGE3YTg4ZThhNzFjMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5YjY1NDMzNTIwYzFhMjkxZDI5NmVjMDNkNmZkYzE0MzIxOTdiYTc4YjVmMjk2YmNjMDEwZTVjM2IwZjEyMDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c014656c73ba4ead931c8a06190a1bc4",
+      "statement": "batch-read 以最多 3 个标签页分批并行读取商品详情，返回 results、errors、warnings，整体状态可为 ok、partial 或 error。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L937-L969",
+          "version": "repo-lines-v1:sha256:873804a36fb9453eadfe4c3f3700dc2f1b2bdae6c2f60eee0ade7bfe422fed34:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3YjU4NTQ2MzgyOGUzMDQ4MTRiZmE2YWVkMDI5MmNhODBhN2JhMzg2ZTYxYTFkM2UwMGIwOTFmNDgyZDA5YzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjN2MzZDYwMTA4MTQ5YzE5ZTAxNzA3MjE4ZTExNzBiNThlZWIwODliOWQ2ZGQxMDNhODBlOTExODY5MzhkMjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwNDUwNDRhYTQ1ZjRlZjljYzliZDIxZTA5MzhjZjM5NjdhNzBmMTdjMTQ5ZjNmMTExNDcyZmE5NmMyYjkzZGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b52569bc3d74c2c805d88b5ee3861ab",
+      "statement": "legacy 单次调用模式支持 login、navigate、read、apply（可带 --submit）、submit、verify、screenshot、delist、copy、platform-search 和 batch-read。",
+      "evidence": [
+        {
+          "resource": "repo://scripts/playwright-runner.js#L1195-L1246",
+          "version": "repo-lines-v1:sha256:01018ed740fffad90631f3751bc5ed94c26b26b86c74607cd5ac389cdd4454f6:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxNGY4NmI0YTA1ODgzZjk1ZGRkZTBhNmZiYzYxNTgyNmI1NjZjNGE4MWRlN2VkNDc1ZDk1NjcwOTZjZDg2ZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ0N2YyMjAzZGUzYWNhNjVhNjVhNjFmYjU3MmVmOTRkMTA5YzQ3OWZiNDQzMjZkMThhZWEzNGU2YjhiNTM5YjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViZGMzMTgzZWE4YmEzYzQ1ZjM0MTMxMDk4Zjg1NTU4NWExNTNiNGIwZmZiODkzYWY4OWVlNTZhNzE3MzcwODQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T19:32:28.132Z"
+  }
+}
